@@ -36,13 +36,13 @@ button{font:inherit;color:inherit;border:0;cursor:pointer;min-height:44px;min-wi
 #renk{display:flex;justify-content:center;gap:4px}#renk button{width:44px;height:44px;padding:6px}#renk i{display:block;width:100%;height:100%;border-radius:50%;border:3px solid #fffaf0}#renk [aria-pressed=true] i{border-color:var(--sari);box-shadow:0 0 0 3px #1b140e}
 #oz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;font-size:13px;background:#1b140ecc;border-radius:10px;padding:7px 12px}#oz i{display:block;height:7px;border-radius:4px;background:#ffffff33;margin-top:3px;overflow:hidden}#oz i::after{content:'';display:block;height:100%;width:var(--w);background:var(--sari)}
 .go{background:var(--sari);color:#231708;font-weight:900;font-size:22px;border-radius:12px;min-height:58px;width:100%}
-.ik{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ik button,.kb{background:#1b140ecc;border-radius:10px;font-size:15px}[aria-pressed=false][data-a]{opacity:.55;text-decoration:line-through}
+.ik{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.uc{grid-template-columns:1fr 1fr 1.6fr}.ik button,.kb{background:#1b140ecc;border-radius:10px;font-size:15px}[aria-pressed=false][data-a]{opacity:.55;text-decoration:line-through}
 </style>
 <div id="menu" hidden><div id="ad" class="lev"><h1>Zirve Yolu</h1><p>4x4 arazi oyunu</p></div>
 <div id="alt"><div class="sec lev" id="arac"><button id="a0" aria-label="Önceki araç">‹</button><div><b id="an"></b><span id="ac"></span></div><button id="a1" aria-label="Sonraki araç">›</button></div>
 <div id="oz"></div><div id="renk"></div>
 <div class="sec lev" id="yer"><button id="y0" aria-label="Önceki parkur">‹</button><div><b id="yn"></b><span id="yc"></span></div><button id="y1" aria-label="Sonraki parkur">›</button></div>
-<button class="go" id="bas">Yola çık</button><div class="ik"><button data-a="muz">Müzik</button><button data-a="ses">Ses</button></div></div></div>
+<button class="go" id="bas">Yola çık</button><div class="ik uc"><button data-a="muz">Müzik</button><button data-a="ses">Ses</button><button id="kal"></button></div></div></div>
 <style>
 #hud{position:absolute;inset:0;pointer-events:none}#hud button{pointer-events:auto}
 #ust{position:absolute;inset:10px 10px auto;display:flex;gap:8px;align-items:center}#ust b{font-size:20px;font-weight:900;text-shadow:0 2px 4px #000;min-width:62px}#yol{flex:1;height:12px;border-radius:6px;background:#0009;position:relative;overflow:hidden}#yol i{display:block;height:100%;width:100%;background:var(--sari);transform-origin:left;transform:scaleX(0)}
@@ -67,5 +67,5 @@ button{font:inherit;color:inherit;border:0;cursor:pointer;min-height:44px;min-wi
 <div class="pen" id="mola" hidden><div class="lev"><h2>Mola</h2><button class="go" id="dev">Devam et</button><div class="sr"><button data-a="muz">Müzik</button><input type="range" id="mv2" data-v="mv" min="0" max="100" aria-label="Müzik düzeyi"></div><div class="sr"><button data-a="ses">Ses</button><input type="range" id="sv2" data-v="sv" min="0" max="100" aria-label="Ses düzeyi"></div><button class="kb" id="cik">Garaja dön</button></div></div>
 <div class="pen" id="son" hidden><div class="lev"><div id="md"></div><h2 id="sb"></h2><p id="sp"></p><ol id="sira"></ol><button class="go" id="ileri">Sıradaki parkur</button><div class="ik"><button id="tek">Tekrar sür</button><button id="gar">Garaja dön</button></div></div></div>
 </div>
-<script src="three.min.js"></script><script src="dunya.js"></script><script src="arac.js"></script><script src="oyun.js"></script>
+<script src="three.min.js"></script><script src="kalite.js?v=4"></script><script src="dunya.js?v=4"></script><script src="arac.js?v=4"></script><script src="oyun.js?v=4"></script>
 </body></html>
